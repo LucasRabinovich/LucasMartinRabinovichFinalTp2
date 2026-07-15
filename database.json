@@ -1,0 +1,22 @@
+{
+  "habitaciones": [
+    {
+      "id": "f591d7c3-dcec-4675-9d72-aba61260e990",
+      "nombre": "Suite Presidencial",
+      "plazasDisponibles": 5,
+      "fechaAlta": "2026-07-15"
+    },
+    {
+      "id": "87db1657-5277-4f5f-a910-b1df69fc8498",
+      "nombre": "Suite Presidencial",
+      "plazasDisponibles": 4,
+      "fechaAlta": "2026-07-15"
+    },
+    {
+      "id": "df4651c1-7a35-428d-a2e8-a606e8eb3f1e",
+      "nombre": "Suite Presidencial",
+      "plazasDisponibles": 4,
+      "fechaAlta": "2026-07-15"
+    }
+  ]
+}
